@@ -87,6 +87,17 @@
       "track_iap": true,
       "iap_ids": [],
       "remark": "OK Cam - Snap Anything（拍什麼都 ok）"
+    },
+    {
+      "id": "1422471180",
+      "regions": [
+        "tw"
+      ],
+      "language": "zh-TW",
+      "track_app": true,
+      "track_iap": true,
+      "iap_ids": [],
+      "remark": "Dazz Cam - Vintage Camera（正版 DAZZ PTE. LTD.）"
     }
   ]
 }
