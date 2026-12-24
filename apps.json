@@ -109,6 +109,17 @@
       "track_iap": true,
       "iap_ids": [],
       "remark": "TonePod - 修圖調色配方"
+    },
+    {
+      "id": "1666645584",
+      "regions": [
+        "tw"
+      ],
+      "language": "zh-TW",
+      "track_app": true,
+      "track_iap": true,
+      "iap_ids": [],
+      "remark": "Clever Cleaner: 手機清理助手（CleverFiles Inc.）"
     }
   ]
 }
